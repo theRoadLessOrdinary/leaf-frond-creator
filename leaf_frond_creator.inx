@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+
+	<name>Leaf/Frond Creator</name>
+	<id>maps_edge.leaf_frond_creator</id>
+
+	<param name="help" type="description">Select, in this order: one or more example leaves (drawn upright, base at the bottom), the stem, then the guide lines that touch the stem. Or select one group holding them in that order. Each guide sets the leaf length and shape where it touches; a curved guide bends the leaves. Leaves fill the stem base to base, blending between guides on the same side. Each leaf copies the example closest to its length, stretched along its length only.</param>
+	<param name="gap" type="float" min="0" max="100" precision="2" gui-text="Gap between leaf bases (mm)">0</param>
+	<param name="length_var" type="float" min="0" max="90" precision="0" gui-text="Length variation (%)">0</param>
+	<param name="delete_guides" type="bool" gui-text="Delete guides">false</param>
+
+	<effect>
+		<object-type>all</object-type>
+		<effects-menu>
+			<submenu name="Map's Edge Tools" translatable="no">
+				<submenu name="Paths" translatable="no" />
+			</submenu>
+		</effects-menu>
+	</effect>
+
+	<script>
+		<command location="inx" interpreter="python">leaf_frond_creator.py</command>
+	</script>
+
+</inkscape-extension>
